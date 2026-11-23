@@ -1,3 +1,3 @@
-Independent source snapshot based on 55819e7c8fb434eaa28eee8c14609195ddd73676
-Archive sha256: e1388bcd083953f5e88f0925b28aad224f06248e98137453b14429a6156b0256
+Independent source snapshot based on fc92198ba96f2d97af9983d5c913775881aab430
+Archive sha256: ce8002d00365132ad6ba22695a108969a770b4a0c32cdd850b68514480832302
 Website, API and own account authentication use luxoreride.de.
